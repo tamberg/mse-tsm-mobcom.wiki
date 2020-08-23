@@ -42,43 +42,6 @@ UART RX|RX  |**0** (RX) |**0** (RX)
 ## Resources
 * https://docs.particle.io/datasheets/accessories/mesh-accessories/#grove-shield
 
-# Grove Base Hat for Raspberry Pi
-## Buy
-* https://www.seeedstudio.com/Grove-Base-Hat-for-Raspberry-Pi-Zero-p-3187.html (~9$)
-
-## Code
-### Python on Raspberry Pi
-* Library: https://github.com/Seeed-Studio/grove.py
-
-## Pinout
-<img title="Image (c) seeedstudio.com" src="https://c2.staticflickr.com/8/7908/46322891174_d7aede24dc_o.jpg"/>
-
-### Mapping
-
-Grove|Raspberry Pi
-:---|:---
-A0 |*
-A1 |*
-A2 |*
-A3 |*
-A4 |*
-A5 |*
-D5 |GPIO/BCM pin 5
-D6 |GPIO/BCM pin 6
-D16 |GPIO/BCM pin 16
-D17 |GPIO/BCM pin 17
-PWM 12 |GPIO/BCM pin 12 (PWM0)
-PWM 13 |GPIO/BCM pin 13 (PWM1)
-I2C SDA |SDA
-I2C SCL |SCL
-UART TX |TX
-UART RX |RX
-
-*) available via I2C
-
-## Resources
-* http://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi_Zero/
-
 # Grove Jumper Wires
 <img src="https://c2.staticflickr.com/8/7813/40261306743_f738253c36_z.jpg"/>
 
