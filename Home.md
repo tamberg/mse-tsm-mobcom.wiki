@@ -5,7 +5,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 ## Development tools
 ### Development environment
 * [Android Studio](./Android-Studio)
-* [Arduino](./Arduino)
+* [Arduino IDE](./Arduino-IDE)
 
 ### Command-line tools
 * [curl](./Command-Line-Tools#curl)
