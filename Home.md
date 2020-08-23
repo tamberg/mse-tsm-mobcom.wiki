@@ -1,11 +1,10 @@
-# IoT Engineering Wiki
-The Wiki contains tools and hardware setup instructions which are referenced by lessons.
+# MSE TSM MobCom Wiki
+The Wiki contains tools and hardware setup instructions which are referenced by this course.
 
 Found a typo or something missing? [Submit an issue](./../issues).
 ## Development tools
 ### Development environment
 * [Arduino](./Arduino)
-* [VS Code](./VS-Code)
 
 ### Command-line tools
 * [curl](./Command-Line-Tools#curl)
@@ -16,17 +15,8 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Wireshark](https://wireshark.org)
 
 ## Hardware
-<img src="https://live.staticflickr.com/65535/47993555067_c2609c5749_b.jpg"/>
-
-### Linux computers
-* [Raspberry Pi Zero W](./Raspberry-Pi-Zero-W) with Wi-Fi & BLE
-
-### Microcontrollers
-* [Feather Huzzah ESP8266](./Feather-Huzzah-ESP8266) with Wi-Fi
+### Microcontroller
 * [Feather nRF52840 Express](./Feather-nRF52840-Express) with BLE
-
-### Extensions
-* [FeatherWing RFM95W](./FeatherWing-RFM95W) LoRaWAN
 
 ### Grove sensors
 * [Button](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#button)
@@ -43,7 +33,6 @@ Found a typo or something missing? [Submit an issue](./../issues).
 
 ### Grove adapters
 * [Grove Shield for Feather](./Grove-Adapters#grove-shield-for-feather) by Particle
-* [Grove Base Hat for Raspberry Pi](./Grove-Adapters#grove-base-hat-for-raspberry-pi)
 * [Grove Jumper Wires](./Grove-Adapters#grove-jumper-wires)
 
 ## IoT platforms
@@ -58,7 +47,3 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Design](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#design)
 * [Makers](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#makers)
 * [Future](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#future)
-
-### Javascript
-* http://eloquentjavascript.net/index.html
-* https://github.com/advanced-js/syllabus#resources
