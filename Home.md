@@ -4,6 +4,7 @@ The Wiki contains tools and hardware setup instructions which are referenced by 
 Found a typo or something missing? [Submit an issue](./../issues).
 ## Development tools
 ### Development environment
+* [Android Studio](./Android-Studio)
 * [Arduino](./Arduino)
 
 ### Command-line tools
