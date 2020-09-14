@@ -47,7 +47,7 @@ $ adafruit-nrfutil.exe --verbose dfu serial --package feather_nrf52840_express_b
 
 ### nRF52840 Sense
 * https://learn.adafruit.com/adafruit-feather-sense/pinouts
-<img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/089/073/original/sensors_Feather_Sense_top.jpg?1583794230"/>
+<img title="CC BY-SA adafruit.com" src="https://cdn-shop.adafruit.com/970x728/4516-13.jpg"/>
 
 ## Resources
 * https://learn.adafruit.com/adafruit-feather-sense
