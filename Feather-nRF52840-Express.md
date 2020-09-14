@@ -44,7 +44,11 @@ $ adafruit-nrfutil.exe --verbose dfu serial --package feather_nrf52840_express_b
 * <s>https://learn.adafruit.com/bluefruit-nrf52-feather-learning-guide/device-pinout</s> (see [#15](https://github.com/tamberg/fhnw-iot/issues/15))
 <img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/068/578/large1024/circuitpython_Screenshot_2019-01-02_at_12.04.27.png?1546446487"/>
 
+https://learn.adafruit.com/adafruit-feather-sense/pinouts
+<img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/089/073/original/sensors_Feather_Sense_top.jpg?1583794230"/>
+
 ## Resources
+* https://learn.adafruit.com/adafruit-feather-sense
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather ([.pdf](https://cdn-learn.adafruit.com/downloads/pdf/introducing-the-adafruit-nrf52840-feather.pdf))
 * https://www.nordicsemi.com/Products/Low-power-short-range-wireless/nRF52840
 * https://www.bluetooth.com/specifications/%20bluetooth-core-specification/bluetooth5
