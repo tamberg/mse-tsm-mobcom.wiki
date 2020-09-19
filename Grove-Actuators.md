@@ -31,8 +31,7 @@ Yellow|CLK (Digital)
     #define CLK 9 // Grove adapter D4
     #define DIO 10
     ```
-### Python on Raspberry Pi
-* Library: https://github.com/Seeed-Studio/grove.py
+
 ## Resources
 * http://wiki.seeedstudio.com/Grove-4-Digit_Display/
 * https://github.com/Seeed-Studio/Grove_4Digital_Display/ ([.zip](https://github.com/Seeed-Studio/Grove_4Digital_Display/archive/master.zip))
@@ -59,8 +58,7 @@ Yellow|SIG (Digital)
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/ (built-in)
 * Example: File > Examples > Basics > Blink (replace LED_BUILTIN with GPIO number)
-### Python on Raspberry Pi
-* Library: https://github.com/Seeed-Studio/grove.py
+
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Buzzer/
 
@@ -84,8 +82,7 @@ Yellow|CIN (Clock In, Digital)|COUT (Clock Out, Digital)
 ### Arduino
 * Library: Sketch > Include Library > Manage Libraries... > Grove Chainable RGB LED > Install
 * Example: File > Examples > Chainable RGB LED > ...
-### Python on Raspberry Pi
-* Library: https://github.com/Seeed-Studio/grove.py
+
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Chainable_RGB_LED/
 * https://github.com/pjpmarques/ChainableLED ([.zip](https://github.com/pjpmarques/ChainableLED/archive/master.zip))
@@ -110,7 +107,6 @@ Yellow|SIG (Digital)
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/ (built-in)
 * Example: File > Examples > Basics > Blink (replace LED_BUILTIN with GPIO number)
-### Python on Raspberry Pi
-* Library: https://github.com/Seeed-Studio/grove.py
+
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Red_LED/
