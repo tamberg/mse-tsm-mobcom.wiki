@@ -22,6 +22,7 @@ Browse them by [physical property](#physical-property) or by [sensing device typ
 * Gyroscope ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer))
 * Magnetometer ([LIS3MDL](#lis3mdl-magnetometer))
 * Microphone ([MP34DT01-M](#mp34dt01-m-pdm-microphone-and-sound-sensor))
+* Thermometer ([BMP280](#bmp280-temperature-and-pressure-sensor))
 
 # APDS9960 Color, Gesture and Proximity Sensor
 ## Pinout
