@@ -7,10 +7,10 @@
 * [Humidity]()
 * [Magnetometer]()
 * [Orientation]()
-* [Pressure]()
+* [Pressure](#bmp280-temperature-and-pressure-sensor)
 * [Proximity](#apds9960-color-gesture-and-proximity-sensor)
 * [Sound]()
-* [Temperature]()
+* [Temperature](#bmp280-temperature-and-pressure-sensor)
 
 # APDS9960 Color, Gesture and Proximity Sensor
 The Feather nRF52840 Sense has a light intensity sensor, the [APDS9960](https://docs.broadcom.com/docs/AV02-4191EN).
