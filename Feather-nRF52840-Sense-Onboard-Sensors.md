@@ -9,6 +9,7 @@ The Feather nRF52840 Sense has quite a few onboard sensors.
 * Gesture ([APDS9960](#apds9960-color-gesture-and-proximity-sensor))
 * Humidity ([SHT30](#sht30-humidity-sensor))
 * Light ([APDS9960](#apds9960-color-gesture-and-proximity-sensor))
+* Magnetism ([LIS3MDL](#lis3mdl-magnetometer))
 * Orientation ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer) w/ [LIS3MDL](#lis3mdl-magnetometer))
 * Proximity ([APDS9960](#apds9960-color-gesture-and-proximity-sensor))
 * Sound ([MP34DT01-M](#mp34dt01-m-pdm-microphone-and-sound-sensor))
