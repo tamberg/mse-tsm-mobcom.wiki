@@ -1,4 +1,6 @@
 # Overview
+The Feather nRF52840 Sense has quite a few on-board sensors.
+
 ## Physical property
 * Acceleration ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer))
 * Color ([APDS9960](#apds9960-color-gesture-and-proximity-sensor))
@@ -20,8 +22,6 @@
 * Microphone ([MP34DT01-M](#mp34dt01-m-pdm-microphone-and-sound-sensor))
 
 # APDS9960 Color, Gesture and Proximity Sensor
-The Feather nRF52840 Sense has a light intensity sensor, the [APDS9960](https://docs.broadcom.com/docs/AV02-4191EN).
-
 ## Pinout
 Sensor is I2C on standard pins, address 0x39 and IRQ pin on digital pin 36.
 
