@@ -1,11 +1,14 @@
 # Overview
 ## Physical property
-* [Acceleration]()
-* [Color](#apds9960-color-gesture-and-proximity-sensor)
-* [Gesture](#apds9960-color-gesture-and-proximity-sensor)
-* [Humidity]()
-* [Light](#apds9960-color-gesture-and-proximity-sensor)
-* [Orientation]()
+Property|Sensor
+:---|:---
+Acceleration |...
+Color|[APDS9960](#apds9960-color-gesture-and-proximity-sensor)
+Gesture|[APDS9960](#apds9960-color-gesture-and-proximity-sensor)
+Humidity| []()
+Light|[](#apds9960-color-gesture-and-proximity-sensor)
+Orientation|[]()
+
 * [Pressure](#bmp280-temperature-and-pressure-sensor) (barometric)
 * [Proximity](#apds9960-color-gesture-and-proximity-sensor)
 * [Sound](#mp34dt01-m-pdm-microphone-and-sound-sensor)
