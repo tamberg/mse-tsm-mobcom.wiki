@@ -29,7 +29,17 @@ Sensor is I2C on standard pins, address 0x39 and IRQ pin on digital pin 36.
 * https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058192
 
 # BMP280 Temperature and Pressure Sensor
-This sensor is a precision sensing solution for measuring barometric pressure with ±1 hPa absolute accuracy, and temperature with ±1.0°C accuracy. Because pressure changes with altitude, and the pressure measurements are so good, you can also use it as an altimeter with ±1 meter accuracy. It has a low altitude noise of 0.25m and a fast conversion time. Sensor is I2C on standard pins, address 0x77
+## Pinout
+Sensor is I2C on standard pins, address 0x77
+
+## Code
+### Arduino
+* Library: Sketch > Include Library > Manage Libraries... > **Adafruit_BMP280** > Install 
+* Example: File > Examples > Adafruit_BMP280 > ...
+
+## Resources
+* https://github.com/adafruit/Adafruit_BMP280 w/ [examples](https://github.com/adafruit/Adafruit_BMP280/tree/master/examples)
+* https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058195
 
 # LIS3MDL Magnetometer
 Sense the magnetic fields that surround us with this handy triple-axis magnetometer (compass) module. Magnetometers can sense where the strongest magnetic force is coming from, generally used to detect magnetic north, but can also be used for measuring magnetic fields. This sensor tends to be paired with a 6-DoF (degree of freedom) accelerometer/gyroscope to create a 9-DoF inertial measurement unit that can detect its orientation in real-space thanks to Earth's stable magnetic field. Sensor is I2C on standard pins, address 0x1C
