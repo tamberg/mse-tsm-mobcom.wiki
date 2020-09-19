@@ -19,11 +19,11 @@ Found a typo or something missing? [Submit an issue](./../issues).
 ### Microcontroller
 * [Feather nRF52840 Sense](./Feather-nRF52840-Sense) with BLE
 
-### On-board sensors
-* [Feather nRF52840 Sense on-board Sensors](./Feather-nRF52840-Sense#on-board-sensors)
+### Onboard sensors
+* [Feather nRF52840 Sense onboard sensors](./Feather-nRF52840-Sense#on-board-sensors)
 
-### On-board actuators
-* [Feather nRF52840 Sense on-board Actuators](./Feather-nRF52840-Sense#on-board-actuators)
+### Onboard actuators
+* [Feather nRF52840 Sense onboard actuators](./Feather-nRF52840-Sense#on-board-actuators)
 
 ### Grove sensors (on request)
 * [Button](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#button)
