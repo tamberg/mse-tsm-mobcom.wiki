@@ -20,10 +20,10 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Feather nRF52840 Sense](./Feather-nRF52840-Sense) with BLE
 
 ### On-board sensors
-* TODO
+* [Feather nRF52840 Sense on-board Sensors](./Feather-nRF52840-Sense#on-board-sensors)
 
 ### On-board actuators
-* TODO
+* [Feather nRF52840 Sense on-board Actuators](./Feather-nRF52840-Sense#on-board-actuators)
 
 ### Grove sensors (on request)
 * [Button](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#button)
