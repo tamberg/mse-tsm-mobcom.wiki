@@ -30,7 +30,7 @@ Sensor is I2C on standard pins, address 0x39 and IRQ pin on digital pin 36.
 
 # BMP280 Temperature and Pressure Sensor
 ## Pinout
-Sensor is I2C on standard pins, address 0x77
+Sensor is I2C on standard pins, address 0x77.
 
 ## Code
 ### Arduino
