@@ -2,7 +2,7 @@
 The Feather nRF52840 Sense has a light intensity sensor, the [APDS9960](https://docs.broadcom.com/docs/AV02-4191EN).
 
 ## Pinout
-Sensor is I2C on standard pins, address 0x39 and IRQ pin on digital pin 36
+Sensor is I2C on standard pins, address 0x39 and IRQ pin on digital pin 36.
 
 ## Code
 ### Arduino
