@@ -1,6 +1,6 @@
 # Overview
 * [Accelerometer]()
-* [Button]()
+* [Button](#button)
 * [Color](#apds9960-color-gesture-and-proximity-sensor)
 * [Gesture](#apds9960-color-gesture-and-proximity-sensor)
 * [Gyroscope]()
