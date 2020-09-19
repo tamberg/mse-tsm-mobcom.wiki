@@ -3,7 +3,7 @@ The [Feather nRF52840 Sense](./Feather-nRF52840-Sense) has onboard sensors to me
 
 * Acceleration ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer))
 * Barometric pressure ([BMP280](#bmp280-temperature-and-pressure-sensor))
-* Button press ([User Button](#user-button))
+* Button clicks ([User Button](#user-button))
 * Color ([APDS9960](#apds9960-color-gesture-and-proximity-sensor))
 * Gesture ([APDS9960](#apds9960-color-gesture-and-proximity-sensor))
 * Humidity ([SHT30](#sht30-humidity-sensor))
