@@ -17,18 +17,16 @@ Found a typo or something missing? [Submit an issue](./../issues).
 
 ## Hardware
 ### Microcontroller
-* [Feather nRF52840 Sense](./Feather-nRF52840-Sense) with BLE and on-board sensors
+* [Feather nRF52840 Sense](./Feather-nRF52840-Sense) with BLE and sensors
 
-### Grove sensors
-These sensors are available on request.
+### Grove sensors (on request)
 * [Button](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#button)
 * [Light Sensor v1.2](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#light-sensor-v12)
 * [Rotary Angle Sensor](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#rotary-angle-sensor)
 * [Temperature & Humidity Sensor](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#temperature--humidity-sensor)
 * [Ultrasonic Ranger](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#ultrasonic-ranger)
 
-### Grove actuators
-These actuators are available on request.
+### Grove actuators (on request)
 * [4-Digit Display](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#4-digit-display-tm1637)
 * [Buzzer](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#buzzer)
 * [Chainable RGB LED](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#chainable-rgb-led)
@@ -36,7 +34,7 @@ These actuators are available on request.
 
 ### Grove adapters
 * [Grove Shield for Feather](./Grove-Adapters#grove-shield-for-feather) by Particle
-* [Grove Jumper Wires](./Grove-Adapters#grove-jumper-wires)
+* [Grove Jumper Wires](./Grove-Adapters#grove-jumper-wires) (on request)
 
 ## IoT platforms
 * [Dweet.io](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#dweetio)
