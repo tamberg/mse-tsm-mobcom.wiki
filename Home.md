@@ -17,8 +17,8 @@ Found a typo or something missing? [Submit an issue](./../issues).
 
 ## Hardware
 ### Microcontroller
-* [Feather nRF52840 Express](./Feather-nRF52840-Express) with BLE
 * [Feather nRF52840 Sense](./Feather-nRF52840-Sense) with BLE and on-board sensors
+* or [Feather nRF52840 Express](./Feather-nRF52840-Express) with BLE (on request)
 
 ### Grove sensors (on request)
 * [Button](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#button)
