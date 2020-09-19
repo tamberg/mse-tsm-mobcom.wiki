@@ -5,7 +5,6 @@ Browse them by [physical property](#physical-property) or by [sensing device typ
 
 ## Physical property
 * Acceleration ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer))
-* Click ([User Button](#user-button))
 * Color ([APDS9960](#apds9960-color-gesture-and-proximity-sensor))
 * Gesture ([APDS9960](#apds9960-color-gesture-and-proximity-sensor))
 * Humidity ([SHT30](#sht30-humidity-sensor))
