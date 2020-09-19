@@ -52,7 +52,7 @@ Sensor is I2C on standard pins, address 0x1C.
 
 ## Resources
 * https://github.com/adafruit/Adafruit_LIS3MDL w/ [examples](https://github.com/adafruit/Adafruit_LIS3MDL/tree/master/examples)
-* https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058195
+* https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058191
 
 # LSM6DS33 Gyro and Accelerometer
 ## Pinout
@@ -65,7 +65,7 @@ Sensor is I2C on standard pins, address 0x6A and IRQ pin on digital pin 3.
 
 ## Resources
 * https://github.com/adafruit/Adafruit_LSM6DS33 w/ [examples](https://github.com/adafruit/Adafruit_LSM6DS33/tree/master/examples)
-* https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058195
+* https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058190
 
 # MP34DT01-M PDM Microphone and Sound Sensor
 ## Pinout
@@ -78,7 +78,7 @@ In Arduino, D34 is PDM data, and D35 is PDM clock.
 
 ## Resources
 * https://github.com/arduino-libraries/ArduinoSound w/ [examples](https://github.com/arduino-libraries/ArduinoSound/tree/master/examples)
-* https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058195
+* https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058193
 
 # SHT30 Humidity Sensor
 ## Pinout
@@ -91,7 +91,7 @@ Sensor is I2C on standard pins, address 0x44.
 
 ## Resources
 * https://github.com/adafruit/Adafruit_SHT31 w/ [examples](https://github.com/adafruit/Adafruit_SHT31/tree/master/examples)
-* https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058195
+* https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058194
 
 # User Button
 The button on the right is both usable by the bootloader and user-controllable. Address it in code using pin D7 in Arduino.
