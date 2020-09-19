@@ -10,7 +10,7 @@
 * [Sound](#mp34dt01-m-pdm-microphone-and-sound-sensor)
 * [Temperature](#bmp280-temperature-and-pressure-sensor)
 
-## Sensor device
+## Sensing device
 * [Accelerometer]()
 * [Button](#button)
 * [Gyroscope]()
