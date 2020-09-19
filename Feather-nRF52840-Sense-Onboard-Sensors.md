@@ -1,7 +1,6 @@
-# Overview
-The [Feather nRF52840 Sense](./Feather-nRF52840-Sense) has quite a few onboard sensors.
+# Overview by physical property
+The [Feather nRF52840 Sense](./Feather-nRF52840-Sense) has quite a few onboard sensors, it can measure:
 
-## Physical property
 * Acceleration ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer))
 * Barometric pressure ([BMP280](#bmp280-temperature-and-pressure-sensor))
 * Button press ([User Button](#user-button))
