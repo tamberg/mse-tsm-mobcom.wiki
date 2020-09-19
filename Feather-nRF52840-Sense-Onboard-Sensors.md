@@ -1,4 +1,4 @@
-# APDS9960 Light, Color, Gesture and Proximity Sensor
+# APDS9960 Color, Gesture and Proximity Sensor
 The Feather nRF52840 Sense has a light intensity sensor, the [APDS9960](https://docs.broadcom.com/docs/AV02-4191EN).
 
 ## Pinout
@@ -7,12 +7,13 @@ Sensor is I2C on standard pins, address 0x39 and IRQ pin on digital pin 36
 ## Code
 ### Arduino
 * Library: Sketch > Include Library > Manage Libraries... > **Arduino_APDS9960** > Install 
-* Example: File > Examples > Arduino_APDS9960
+* Example: File > Examples > Arduino_APDS9960 > ...
 
 ## Resources
 * https://docs.broadcom.com/docs/AV02-4191EN
 * https://www.arduino.cc/en/Reference/Arduino_APDS9960
-* https://github.com/arduino-libraries/Arduino_APDS9960
+* https://github.com/arduino-libraries/Arduino_APDS9960 and [examples](https://github.com/arduino-libraries/Arduino_APDS9960/tree/master/examples)
+* https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058192
 
 # BMP280 Temperature and Pressure Sensor
 This sensor is a precision sensing solution for measuring barometric pressure with ±1 hPa absolute accuracy, and temperature with ±1.0°C accuracy. Because pressure changes with altitude, and the pressure measurements are so good, you can also use it as an altimeter with ±1 meter accuracy. It has a low altitude noise of 0.25m and a fast conversion time. Sensor is I2C on standard pins, address 0x77
