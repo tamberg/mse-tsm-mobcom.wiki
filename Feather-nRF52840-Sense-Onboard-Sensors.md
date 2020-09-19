@@ -103,3 +103,4 @@ Arduino pin 7.
 * Example: File > Examples > Basics > DigitalReadSerial
 
 ## Resources
+* https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058197
