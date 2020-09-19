@@ -6,7 +6,7 @@
 * [Humidity]()
 * [Light](#apds9960-color-gesture-and-proximity-sensor)
 * [Orientation]()
-* [Pressure](#bmp280-temperature-and-pressure-sensor) (Barometric)
+* [Pressure](#bmp280-temperature-and-pressure-sensor) (barometric)
 * [Proximity](#apds9960-color-gesture-and-proximity-sensor)
 * [Sound](#mp34dt01-m-pdm-microphone-and-sound-sensor)
 * [Temperature](#bmp280-temperature-and-pressure-sensor)
