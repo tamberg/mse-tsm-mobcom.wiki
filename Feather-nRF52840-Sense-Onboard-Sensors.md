@@ -6,10 +6,11 @@
 * [Gyroscope]()
 * [Humidity]()
 * [Magnetometer]()
+* [Microphone](#mp34dt01-m-pdm-microphone-and-sound-sensor)
 * [Orientation]()
 * [Pressure](#bmp280-temperature-and-pressure-sensor)
 * [Proximity](#apds9960-color-gesture-and-proximity-sensor)
-* [Sound]()
+* [Sound](#mp34dt01-m-pdm-microphone-and-sound-sensor)
 * [Temperature](#bmp280-temperature-and-pressure-sensor)
 
 # APDS9960 Color, Gesture and Proximity Sensor
