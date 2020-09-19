@@ -68,10 +68,8 @@ Sensor is I2C on standard pins, address 0x6A and IRQ pin on digital pin 3.
 * https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058195
 
 # MP34DT01-M PDM Microphone and Sound Sensor
-PDM sound sensor. In Arduino, D34 is PDM data, and D35 is PDM clock.
-
 ## Pinout
-Sensor is I2C on standard pins, address 0x77.
+In Arduino, D34 is PDM data, and D35 is PDM clock.
 
 ## Code
 ### Arduino
@@ -83,10 +81,8 @@ Sensor is I2C on standard pins, address 0x77.
 * https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058195
 
 # SHT30 Humidity Sensor
-This sensor has an excellent ±2% relative humidity and ±0.5°C accuracy for most uses. Sensor is I2C on standard pins, address 0x44
-
 ## Pinout
-Sensor is I2C on standard pins, address 0x77.
+Sensor is I2C on standard pins, address 0x44.
 
 ## Code
 ### Arduino
