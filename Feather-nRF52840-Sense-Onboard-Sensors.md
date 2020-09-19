@@ -1,16 +1,16 @@
 # Overview
+* [Accelerometer]()
+* [Button]()
 * [Color]()
 * [Gesture]()
-* [Proximity]()
-* [Temperature]()
-* [Pressure]()
-* [Button]()
 * [Gyroscope]()
-* [Accelerometer]()
-* [Magnetometer]()
 * [Humidity]()
-* [Sound]()
+* [Magnetometer]()
 * [Orientation]()
+* [Pressure]()
+* [Proximity]()
+* [Sound]()
+* [Temperature]()
 
 # APDS9960 Color, Gesture and Proximity Sensor
 The Feather nRF52840 Sense has a light intensity sensor, the [APDS9960](https://docs.broadcom.com/docs/AV02-4191EN).
