@@ -1,5 +1,5 @@
 # Overview
-The Feather nRF52840 Sense has quite a few onboard sensors.
+The Feather nRF52840 Sense has quite a few onboard sensors, browse them by physical property or by sensing device type.
 
 ## Physical property
 * Acceleration ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer))
@@ -13,7 +13,7 @@ The Feather nRF52840 Sense has quite a few onboard sensors.
 * Sound ([MP34DT01-M](#mp34dt01-m-pdm-microphone-and-sound-sensor))
 * Temperature ([BMP280](#bmp280-temperature-and-pressure-sensor))
 
-## Sensing device
+## Sensing device type
 * Accelerometer ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer))
 * Barometer ([BMP280](#bmp280-temperature-and-pressure-sensor))
 * Button ([User Button](#user-button))
