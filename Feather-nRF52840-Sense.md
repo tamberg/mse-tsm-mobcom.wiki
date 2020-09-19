@@ -15,7 +15,7 @@
   adafruit-nrfutil version 0.5.3.post12</pre>
   If the modem manager interferes with adafruit-nrfutil, try
   <pre>$ sudo bash -c "systemctl stop ModemManager&&systemctl disable ModemManager"</pre>
-* Tools > Board > Adafruit Bluefruit nRF52840 Feather Sense
+* Tools > Board > Adafruit Feather Bluefruit Sense
 * Tools > Port > ...
 
 #### Libraries
