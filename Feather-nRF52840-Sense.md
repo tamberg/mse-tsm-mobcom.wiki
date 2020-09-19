@@ -43,13 +43,13 @@ $ adafruit-nrfutil.exe --verbose dfu serial --package feather_nrf52840_express_b
 <img title="CC BY-SA adafruit.com" src="https://cdn-shop.adafruit.com/970x728/4516-13.jpg"/>
 
 ### I2C Addresses
-Sensor|I2C address|IRQ
+Sensor|I2C address|IRQ pin
 :---|:---|:---
 APDS9960|0x39|36
-BMP280|0x77|
-LIS3MDL|0x1C|
+BMP280|0x77|-
+LIS3MDL|0x1C|-
 LSM6DS33|0x6A|3
-SHT30|0x44|
+SHT30|0x44|-
 
 ## On-board Sensors
 TODO
