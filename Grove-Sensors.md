@@ -84,14 +84,6 @@ Yellow|SIG (Digital)
 
 ## Code
 ### Arduino
-#### ESP8266
-* Library: Sketch > Include Library > Manage Libraries... > **DHTesp** > Install 
-* Example: File > Examples > DHT sensor library for ESPx > DHT_ESP8266
-    * In the example code, make sure to use DHT11<pre>
-//dht.setup(..., DHTesp::DHT22);
-dht.setup(..., DHTesp::DHT11);</pre>
-
-#### nRF52840
 * Library: Sketch > Include Library > Manage Libraries... > **Grove DHT11** > Install 
 * Example: File > Examples > Grove Temperature and Humidity Sensor > DHTtester
     * In the example code, make sure to use DHT11<pre>
