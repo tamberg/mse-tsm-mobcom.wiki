@@ -42,6 +42,15 @@ $ adafruit-nrfutil.exe --verbose dfu serial --package feather_nrf52840_express_b
 * https://learn.adafruit.com/adafruit-feather-sense/pinouts
 <img title="CC BY-SA adafruit.com" src="https://cdn-shop.adafruit.com/970x728/4516-13.jpg"/>
 
+## Pinout
+Sensor|I2C address|IRQ
+:---|:---|:---
+LSM6DS33|0x6A|3
+LIS3MDL|0x1C|
+APDS9960|0x39|36
+SHT30|0x44|
+BMP280|0x77|
+
 ## On-board Sensors
 TODO
 
