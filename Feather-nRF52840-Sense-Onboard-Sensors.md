@@ -4,14 +4,16 @@
 * [Color](#apds9960-color-gesture-and-proximity-sensor)
 * [Gesture](#apds9960-color-gesture-and-proximity-sensor)
 * [Humidity]()
+* [Light](#apds9960-color-gesture-and-proximity-sensor)
 * [Orientation]()
-* [Pressure](#bmp280-temperature-and-pressure-sensor)
+* [Pressure](#bmp280-temperature-and-pressure-sensor) (Barometric)
 * [Proximity](#apds9960-color-gesture-and-proximity-sensor)
 * [Sound](#mp34dt01-m-pdm-microphone-and-sound-sensor)
 * [Temperature](#bmp280-temperature-and-pressure-sensor)
 
 ## Sensing device
 * [Accelerometer]()
+* [Barometer](#bmp280-temperature-and-pressure-sensor)
 * [Button](#button)
 * [Gyroscope]()
 * [Magnetometer]()
