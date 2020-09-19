@@ -14,7 +14,7 @@
 ## Sensing device
 * Accelerometer ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer))
 * Barometer ([BMP280](#bmp280-temperature-and-pressure-sensor))
-* Button ([button](#button))
+* Button ([User Button](#button))
 * Gyroscope ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer))
 * Magnetometer ([LS3MDL](#lis3mdl-magnetometer))
 * Microphone ([MP34DT01-M](#mp34dt01-m-pdm-microphone-and-sound-sensor))
