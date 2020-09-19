@@ -1,14 +1,14 @@
 # Overview
 * [Accelerometer]()
 * [Button]()
-* [Color]()
-* [Gesture]()
+* [Color](#apds9960-color-gesture-and-proximity-sensor)
+* [Gesture](#apds9960-color-gesture-and-proximity-sensor)
 * [Gyroscope]()
 * [Humidity]()
 * [Magnetometer]()
 * [Orientation]()
 * [Pressure]()
-* [Proximity]()
+* [Proximity](#apds9960-color-gesture-and-proximity-sensor)
 * [Sound]()
 * [Temperature]()
 
