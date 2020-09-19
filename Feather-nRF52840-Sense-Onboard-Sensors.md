@@ -1,10 +1,11 @@
 # Overview
 The Feather nRF52840 Sense has quite a few onboard sensors.
 
-Browse them by [physical property](#physical-property) or by [sensing device type](#sensing-device-type).
+Browse them by [physical property](#physical-property).
 
 ## Physical property
 * Acceleration ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer))
+* Button press ([User Button](#user-button))
 * Color ([APDS9960](#apds9960-color-gesture-and-proximity-sensor))
 * Gesture ([APDS9960](#apds9960-color-gesture-and-proximity-sensor))
 * Humidity ([SHT30](#sht30-humidity-sensor))
@@ -14,15 +15,6 @@ Browse them by [physical property](#physical-property) or by [sensing device typ
 * Proximity ([APDS9960](#apds9960-color-gesture-and-proximity-sensor))
 * Sound ([MP34DT01-M](#mp34dt01-m-pdm-microphone-and-sound-sensor))
 * Temperature ([BMP280](#bmp280-temperature-and-pressure-sensor))
-
-## Sensing device type
-* Accelerometer ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer))
-* Barometer ([BMP280](#bmp280-temperature-and-pressure-sensor))
-* Button ([User Button](#user-button))
-* Gyroscope ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer))
-* Magnetometer ([LIS3MDL](#lis3mdl-magnetometer))
-* Microphone ([MP34DT01-M](#mp34dt01-m-pdm-microphone-and-sound-sensor))
-* Thermometer ([BMP280](#bmp280-temperature-and-pressure-sensor))
 
 # APDS9960 Color, Gesture and Proximity Sensor
 ## Pinout
