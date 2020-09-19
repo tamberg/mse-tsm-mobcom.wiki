@@ -38,9 +38,9 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Chainable RGB LED](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#chainable-rgb-led)
 * [LED](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#led)
 
-### Grove adapters
+### Grove adapters (on request)
 * [Grove Shield for Feather](./Grove-Adapters#grove-shield-for-feather) by Particle
-* [Grove Jumper Wires](./Grove-Adapters#grove-jumper-wires) (on request)
+* [Grove Jumper Wires](./Grove-Adapters#grove-jumper-wires)
 
 ## IoT platforms
 * [Dweet.io](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#dweetio)
