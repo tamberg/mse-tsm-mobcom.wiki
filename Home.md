@@ -22,6 +22,9 @@ Found a typo or something missing? [Submit an issue](./../issues).
 ### On-board sensors
 * TODO
 
+### On-board actuators
+* TODO
+
 ### Grove sensors (on request)
 * [Button](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#button)
 * [Light Sensor v1.2](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#light-sensor-v12)
