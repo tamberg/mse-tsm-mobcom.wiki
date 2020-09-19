@@ -1,11 +1,4 @@
 # Overview
-## Device
-* [Accelerometer]()
-* [Button](#button)
-* [Gyroscope]()
-* [Magnetometer]()
-* [Microphone](#mp34dt01-m-pdm-microphone-and-sound-sensor)
-
 ## Physical property
 * [Acceleration]()
 * [Color](#apds9960-color-gesture-and-proximity-sensor)
@@ -16,6 +9,13 @@
 * [Proximity](#apds9960-color-gesture-and-proximity-sensor)
 * [Sound](#mp34dt01-m-pdm-microphone-and-sound-sensor)
 * [Temperature](#bmp280-temperature-and-pressure-sensor)
+
+## Sensor device
+* [Accelerometer]()
+* [Button](#button)
+* [Gyroscope]()
+* [Magnetometer]()
+* [Microphone](#mp34dt01-m-pdm-microphone-and-sound-sensor)
 
 # APDS9960 Color, Gesture and Proximity Sensor
 The Feather nRF52840 Sense has a light intensity sensor, the [APDS9960](https://docs.broadcom.com/docs/AV02-4191EN).
