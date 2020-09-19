@@ -18,9 +18,9 @@ Found a typo or something missing? [Submit an issue](./../issues).
 ## Hardware
 ### Microcontroller
 * [Feather nRF52840 Sense](./Feather-nRF52840-Sense) with BLE and on-board sensors
-* or [Feather nRF52840 Express](./Feather-nRF52840-Express) with BLE (on request)
+* [Feather nRF52840 Express](./Feather-nRF52840-Express) with BLE (on request)
 
-### Grove sensors (on request)
+### Grove sensors (not included)
 * [Button](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#button)
 * [Light Sensor v1.2](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#light-sensor-v12)
 * [Rotary Angle Sensor](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#rotary-angle-sensor)
