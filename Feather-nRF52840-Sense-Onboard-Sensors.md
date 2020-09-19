@@ -42,16 +42,60 @@ Sensor is I2C on standard pins, address 0x77.
 * https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058195
 
 # LIS3MDL Magnetometer
-Sense the magnetic fields that surround us with this handy triple-axis magnetometer (compass) module. Magnetometers can sense where the strongest magnetic force is coming from, generally used to detect magnetic north, but can also be used for measuring magnetic fields. This sensor tends to be paired with a 6-DoF (degree of freedom) accelerometer/gyroscope to create a 9-DoF inertial measurement unit that can detect its orientation in real-space thanks to Earth's stable magnetic field. Sensor is I2C on standard pins, address 0x1C
+## Pinout
+Sensor is I2C on standard pins, address 0x1C.
+
+## Code
+### Arduino
+* Library: Sketch > Include Library > Manage Libraries... > **Adafruit_LIS3MDL** > Install 
+* Example: File > Examples > Adafruit_LIS3MDL > ...
+
+## Resources
+* https://github.com/adafruit/Adafruit_LIS3MDL w/ [examples](https://github.com/adafruit/Adafruit_LIS3MDL/tree/master/examples)
+* https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058195
 
 # LSM6DS33 Gyro and Accelerometer
-This sensor is a 6-DoF IMU accelerometer + gyroscope. The 3-axis accelerometer, can tell you which direction is down towards the Earth (by measuring gravity) or how fast the Feather Sense is accelerating in 3D space. The 3-axis gyroscope that can measure spin and twist. Pair with a triple-axis magnetometer to create a 9-DoF inertial measurement unit that can detect its orientation in real-space thanks to Earth's stable magnetic field. Sensor is I2C on standard pins, address 0x6A and IRQ pin on digital pin 3
+## Pinout
+Sensor is I2C on standard pins, address 0x6A and IRQ pin on digital pin 3.
+
+## Code
+### Arduino
+* Library: Sketch > Include Library > Manage Libraries... > **Adafruit_LSM6DS33** > Install 
+* Example: File > Examples > Adafruit_LSM6DS33 > ...
+
+## Resources
+* https://github.com/adafruit/Adafruit_LSM6DS33 w/ [examples](https://github.com/adafruit/Adafruit_LSM6DS33/tree/master/examples)
+* https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058195
 
 # MP34DT01-M PDM Microphone and Sound Sensor
 PDM sound sensor. In Arduino, D34 is PDM data, and D35 is PDM clock.
 
+## Pinout
+Sensor is I2C on standard pins, address 0x77.
+
+## Code
+### Arduino
+* Library: Sketch > Include Library > Manage Libraries... > **ArduinoSound** > Install 
+* Example: File > Examples > ArduinoSound > ...
+
+## Resources
+* https://github.com/arduino-libraries/ArduinoSound w/ [examples](https://github.com/arduino-libraries/ArduinoSound/tree/master/examples)
+* https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058195
+
 # SHT30 Humidity Sensor
 This sensor has an excellent ±2% relative humidity and ±0.5°C accuracy for most uses. Sensor is I2C on standard pins, address 0x44
+
+## Pinout
+Sensor is I2C on standard pins, address 0x77.
+
+## Code
+### Arduino
+* Library: Sketch > Include Library > Manage Libraries... > **Adafruit_SHT31** > Install 
+* Example: File > Examples > Adafruit_SHT31 > ...
+
+## Resources
+* https://github.com/adafruit/Adafruit_SHT31 w/ [examples](https://github.com/adafruit/Adafruit_SHT31/tree/master/examples)
+* https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058195
 
 # User Button
 The button on the right is both usable by the bootloader and user-controllable. Address it in code using pin D7 in Arduino.
