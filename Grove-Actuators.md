@@ -16,15 +16,6 @@ Yellow|CLK (Digital)
 
 ## Code
 ### Arduino
-#### ESP8266
-* Library: Sketch > Include Library > Manage Libraries... > **TM1637** by Avishay Orpaz > Install
-* Example: File > Examples > TM1637 > TM1637Test
-    ```
-    #define CLK 5 // Grove adapter I2C_1 or _2 used as D6
-    #define DIO 4
-    ```
-
-#### nRF52840
 * Library: Sketch > Include Library > Manage Libraries... > **Grove 4-Digit Display** > Install
 * Example: File > Examples > Grove 4-Digit Display > NumberFlow
     ```
