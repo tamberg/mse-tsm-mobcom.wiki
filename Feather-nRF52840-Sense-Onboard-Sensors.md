@@ -16,7 +16,7 @@
 * Barometer ([BMP280](#bmp280-temperature-and-pressure-sensor))
 * Button ([button](#button)
 * [Gyroscope]([LSM6DS33](#lsm6ds33-gyro-and-accelerometer))
-* [Magnetometer]()
+* [Magnetometer]([LS3MDL](#lis3mdl-magnetometer))
 * [Microphone](#mp34dt01-m-pdm-microphone-and-sound-sensor)
 
 # APDS9960 Color, Gesture and Proximity Sensor
