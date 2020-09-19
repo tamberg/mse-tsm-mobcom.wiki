@@ -1,4 +1,4 @@
-# Overview by physical property
+# Overview by Physical Property
 The [Feather nRF52840 Sense](./Feather-nRF52840-Sense) has onboard sensors to measure:
 
 * Acceleration ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer))
