@@ -20,13 +20,12 @@ Sensor is I2C on standard pins, address 0x39 and IRQ pin on digital pin 36.
 
 ## Code
 ### Arduino
-* Library: Sketch > Include Library > Manage Libraries... > **Arduino_APDS9960** > Install 
-* Example: File > Examples > Arduino_APDS9960 > ...
+* Library: Sketch > Include Library > Manage Libraries... > **Adafruit_APDS9960** > Install 
+* Example: File > Examples > Adafruit_APDS9960 > ...
 
 ## Resources
 * https://docs.broadcom.com/docs/AV02-4191EN
-* https://www.arduino.cc/en/Reference/Arduino_APDS9960
-* https://github.com/arduino-libraries/Arduino_APDS9960 w/ [examples](https://github.com/arduino-libraries/Arduino_APDS9960/tree/master/examples)
+* https://github.com/adafruit/Adafruit_APDS9960 w/ [examples](https://github.com/adafruit/Adafruit_APDS9960/tree/master/examples)
 * https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058192
 
 # BMP280 Temperature and Pressure Sensor
