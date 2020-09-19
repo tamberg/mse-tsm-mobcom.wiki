@@ -13,6 +13,7 @@ Red|VCC (3.3V)
 White|NC
 Yellow|SIG (Digital)
 
+## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/ (built-in)
 * Example: File > Examples > Basics > DigitalReadSerial
