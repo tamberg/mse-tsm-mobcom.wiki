@@ -3,10 +3,9 @@
 ## Code
 ### Arduino
 #### Setup (step-by-step)
-* https://learn.adafruit.com/adafruit-arduino-ide-setup/windows-driver-installation
-* https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/arduino-bsp-setup
+* https://learn.adafruit.com/adafruit-feather-sense/arduino-support-setup
+
 #### Setup (for experts)
-* https://github.com/adafruit/Adafruit_Windows_Drivers/releases/latest
 * Preferences > Additional Boards Manager URL: ```https://www.adafruit.com/package_adafruit_index.json```
 * Tools > Board > Boards Manager... > Adafruit nRF52
 * Linux only:
@@ -16,7 +15,7 @@
   adafruit-nrfutil version 0.5.3.post12</pre>
   If the modem manager interferes with adafruit-nrfutil, try
   <pre>$ sudo bash -c "systemctl stop ModemManager&&systemctl disable ModemManager"</pre>
-* Tools > Board > Adafruit Bluefruit nRF52840 Feather Express
+* Tools > Board > Adafruit Bluefruit nRF52840 Feather Sense
 * Tools > Port > ...
 
 #### Libraries
