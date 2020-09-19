@@ -39,9 +39,6 @@ Sensor is I2C on standard pins, address 0x39 and IRQ pin on digital pin 36.
 # BMP280 Temperature and Pressure Sensor
 This sensor is a precision sensing solution for measuring barometric pressure with ±1 hPa absolute accuracy, and temperature with ±1.0°C accuracy. Because pressure changes with altitude, and the pressure measurements are so good, you can also use it as an altimeter with ±1 meter accuracy. It has a low altitude noise of 0.25m and a fast conversion time. Sensor is I2C on standard pins, address 0x77
 
-# Button
-The button on the right is both usable by the bootloader and user-controllable. Address it in code using pin D7 in Arduino.
-
 # LIS3MDL Magnetometer
 Sense the magnetic fields that surround us with this handy triple-axis magnetometer (compass) module. Magnetometers can sense where the strongest magnetic force is coming from, generally used to detect magnetic north, but can also be used for measuring magnetic fields. This sensor tends to be paired with a 6-DoF (degree of freedom) accelerometer/gyroscope to create a 9-DoF inertial measurement unit that can detect its orientation in real-space thanks to Earth's stable magnetic field. Sensor is I2C on standard pins, address 0x1C
 
@@ -53,3 +50,6 @@ PDM sound sensor. In Arduino, D34 is PDM data, and D35 is PDM clock.
 
 # SHT30 Humidity Sensor
 This sensor has an excellent ±2% relative humidity and ±0.5°C accuracy for most uses. Sensor is I2C on standard pins, address 0x44
+
+# User Button
+The button on the right is both usable by the bootloader and user-controllable. Address it in code using pin D7 in Arduino.
