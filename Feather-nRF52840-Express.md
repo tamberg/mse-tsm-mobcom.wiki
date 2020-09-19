@@ -1,6 +1,5 @@
 ## Buy
 * https://www.adafruit.com/product/4062 (~25$)
-* https://www.adafruit.com/product/4516 (~29$, w/ sensors)
 ## Code
 ### Arduino
 #### Setup (step-by-step)
@@ -40,14 +39,9 @@ $ adafruit-nrfutil.exe --verbose dfu serial --package feather_nrf52840_express_b
 * https://www.arduino.cc/reference/en/
 
 ## Pinout
-### nRF52840
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts
 * <s>https://learn.adafruit.com/bluefruit-nrf52-feather-learning-guide/device-pinout</s> (see [#15](https://github.com/tamberg/fhnw-iot/issues/15))
 <img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/068/578/large1024/circuitpython_Screenshot_2019-01-02_at_12.04.27.png?1546446487"/>
-
-### nRF52840 Sense
-* https://learn.adafruit.com/adafruit-feather-sense/pinouts
-<img title="CC BY-SA adafruit.com" src="https://cdn-shop.adafruit.com/970x728/4516-13.jpg"/>
 
 ## Resources
 * https://learn.adafruit.com/adafruit-feather-sense
