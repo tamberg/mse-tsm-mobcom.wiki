@@ -16,7 +16,7 @@ The [Feather nRF52840 Sense](./Feather-nRF52840-Sense) has onboard sensors to me
 
 # APDS9960 Color, Gesture and Proximity Sensor
 ## Pinout
-Sensor is I2C on standard pins, address 0x39 and IRQ pin on digital pin 36.
+Wired to I2C on standard pins, address 0x39 and IRQ on digital pin 36.
 
 ## Code
 ### Arduino
@@ -30,7 +30,7 @@ Sensor is I2C on standard pins, address 0x39 and IRQ pin on digital pin 36.
 
 # BMP280 Temperature and Pressure Sensor
 ## Pinout
-Sensor is I2C on standard pins, address 0x77.
+Wired to I2C on standard pins, address 0x77.
 
 ## Code
 ### Arduino
@@ -43,7 +43,7 @@ Sensor is I2C on standard pins, address 0x77.
 
 # LIS3MDL Magnetometer
 ## Pinout
-Sensor is I2C on standard pins, address 0x1C.
+Wired to I2C on standard pins, address 0x1C.
 
 ## Code
 ### Arduino
@@ -56,7 +56,7 @@ Sensor is I2C on standard pins, address 0x1C.
 
 # LSM6DS33 Gyro and Accelerometer
 ## Pinout
-Sensor is I2C on standard pins, address 0x6A and IRQ pin on digital pin 3.
+Wired to I2C on standard pins, address 0x6A and IRQ on digital pin 3.
 
 ## Code
 ### Arduino
@@ -69,7 +69,7 @@ Sensor is I2C on standard pins, address 0x6A and IRQ pin on digital pin 3.
 
 # MP34DT01-M PDM Microphone and Sound Sensor
 ## Pinout
-In Arduino, D34 is PDM data, and D35 is PDM clock.
+Wired to digital pin 34 for PDM data, and 35 for PDM clock.
 
 ## Code
 ### Arduino
@@ -82,7 +82,7 @@ In Arduino, D34 is PDM data, and D35 is PDM clock.
 
 # SHT30 Humidity Sensor
 ## Pinout
-Sensor is I2C on standard pins, address 0x44.
+Wired to I2C on standard pins, address 0x44.
 
 ## Code
 ### Arduino
@@ -95,7 +95,7 @@ Sensor is I2C on standard pins, address 0x44.
 
 # User Button
 ## Pinout
-Arduino pin 7.
+Hard-wired to digital pin 7.
 
 ## Code
 ### Arduino
