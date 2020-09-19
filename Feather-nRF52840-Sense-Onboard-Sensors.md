@@ -1,12 +1,16 @@
 # Overview
+## Device
 * [Accelerometer]()
 * [Button](#button)
-* [Color](#apds9960-color-gesture-and-proximity-sensor)
-* [Gesture](#apds9960-color-gesture-and-proximity-sensor)
 * [Gyroscope]()
-* [Humidity]()
 * [Magnetometer]()
 * [Microphone](#mp34dt01-m-pdm-microphone-and-sound-sensor)
+
+## Physical property
+* [Acceleration]()
+* [Color](#apds9960-color-gesture-and-proximity-sensor)
+* [Gesture](#apds9960-color-gesture-and-proximity-sensor)
+* [Humidity]()
 * [Orientation]()
 * [Pressure](#bmp280-temperature-and-pressure-sensor)
 * [Proximity](#apds9960-color-gesture-and-proximity-sensor)
