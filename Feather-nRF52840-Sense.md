@@ -42,6 +42,12 @@ $ adafruit-nrfutil.exe --verbose dfu serial --package feather_nrf52840_express_b
 * https://learn.adafruit.com/adafruit-feather-sense/pinouts
 <img title="CC BY-SA adafruit.com" src="https://cdn-shop.adafruit.com/970x728/4516-13.jpg"/>
 
+## On-board Sensors
+TODO
+
+## On-board Actuators
+TODO
+
 ## Resources
 * https://learn.adafruit.com/adafruit-feather-sense
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather ([.pdf](https://cdn-learn.adafruit.com/downloads/pdf/introducing-the-adafruit-nrf52840-feather.pdf))
