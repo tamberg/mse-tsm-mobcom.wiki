@@ -17,9 +17,6 @@ Yellow|SIG (Digital)
 * https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/ (built-in)
 * Example: File > Examples > Basics > DigitalReadSerial
 
-### Python on Raspberry Pi
-* Library: https://github.com/Seeed-Studio/grove.py
-
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Button/
 
@@ -43,8 +40,7 @@ Yellow|SIG (Analog)
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
 * Example: File > Examples > AnalogReadSerial
-### Python on Raspberry Pi
-* Library: https://github.com/Seeed-Studio/grove.py
+
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Light_Sensor/
 
@@ -67,8 +63,7 @@ Yellow|SIG (Analog)
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
 * Example: File > Examples > AnalogReadSerial
-### Python on Raspberry Pi
-* Library: https://github.com/Seeed-Studio/grove.py
+
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
 
@@ -103,8 +98,6 @@ dht.setup(..., DHTesp::DHT11);</pre>
 //#define DHTTYPE DHT22
 #define DHTTYPE DHT11</pre>
 
-### Python on Raspberry Pi
-* Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
 * http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
 * https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor
@@ -128,8 +121,7 @@ Yellow|SIG (Digital, PWM)
 ### Arduino
 * Library: Sketch > Include Library > Manage Libraries... > Grove Ultrasonic Ranger > Install
 * Example: File > Examples > Grove Ultrasonic Ranger > UltrasonicDisplayOnTerm
-### Python on Raspberry Pi
-* Library: https://github.com/Seeed-Studio/grove.py
+
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/
 * https://github.com/Seeed-Studio/Grove_Ultrasonic_Ranger/ ([.zip](https://github.com/Seeed-Studio/Grove_Ultrasonic_Ranger/archive/master.zip))
