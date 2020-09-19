@@ -9,7 +9,7 @@ Browse them by [physical property](#physical-property) or by [sensing device typ
 * Gesture ([APDS9960](#apds9960-color-gesture-and-proximity-sensor))
 * Humidity ([SHT30](#sht30-humidity-sensor))
 * Light ([APDS9960](#apds9960-color-gesture-and-proximity-sensor))
-* Orientation ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer))
+* Orientation ([LSM6DS33](#lsm6ds33-gyro-and-accelerometer) w/ [LIS3MDL](#lis3mdl-magnetometer))
 * Pressure ([BMP280](#bmp280-temperature-and-pressure-sensor))
 * Proximity ([APDS9960](#apds9960-color-gesture-and-proximity-sensor))
 * Sound ([MP34DT01-M](#mp34dt01-m-pdm-microphone-and-sound-sensor))
