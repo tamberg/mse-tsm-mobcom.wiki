@@ -94,4 +94,12 @@ Sensor is I2C on standard pins, address 0x44.
 * https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058194
 
 # User Button
-The button on the right is both usable by the bootloader and user-controllable. Address it in code using pin D7 in Arduino.
+## Pinout
+Arduino pin 7.
+
+## Code
+### Arduino
+* https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/ (built-in)
+* Example: File > Examples > Basics > DigitalReadSerial
+
+## Resources
