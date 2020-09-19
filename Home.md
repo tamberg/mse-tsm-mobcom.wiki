@@ -18,15 +18,16 @@ Found a typo or something missing? [Submit an issue](./../issues).
 ## Hardware
 ### Microcontroller
 * [Feather nRF52840 Express](./Feather-nRF52840-Express) with BLE
+* [Feather nRF52840 Sense](./Feather-nRF52840-Sense) with BLE and on-board sensors
 
-### Grove sensors
+### Grove sensors (on request)
 * [Button](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#button)
 * [Light Sensor v1.2](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#light-sensor-v12)
 * [Rotary Angle Sensor](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#rotary-angle-sensor)
 * [Temperature & Humidity Sensor](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#temperature--humidity-sensor)
 * [Ultrasonic Ranger](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#ultrasonic-ranger)
 
-### Grove actuators
+### Grove actuators (on request)
 * [4-Digit Display](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#4-digit-display-tm1637)
 * [Buzzer](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#buzzer)
 * [Chainable RGB LED](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#chainable-rgb-led)
