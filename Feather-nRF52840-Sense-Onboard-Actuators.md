@@ -8,4 +8,4 @@ Blue LED, labeled *Conn*, is the connectivity status LED, and is user-controllab
 Red LED, pin D13 or LED_BUILTIN in Arduino.
 
 ## NeoPixel RGB LED
-Control it using pin D8 in Arduino.
+NeoPixel RGB LED, pin D8 in Arduino.
