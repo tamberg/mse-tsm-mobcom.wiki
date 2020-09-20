@@ -20,17 +20,18 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Feather nRF52840 Sense](./Feather-nRF52840-Sense) with BLE
 
 ### Onboard sensors
-* [APDS9960 Color, Gesture and Proximity Sensor](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors#apds9960-color-gesture-and-proximity-sensor)
-* [BMP280 Temperature and Pressure Sensor](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors#bmp280-temperature-and-pressure-sensor)
-* [LIS3MDL Magnetometer](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors#lis3mdl-magnetometer)
-* [LSM6DS33 Gyro and Accelerometer](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors#lsm6ds33-gyro-and-accelerometer)
-* [MP34DT01-M PDM Microphone and Sound Sensor](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors#mp34dt01-m-pdm-microphone-and-sound-sensor)
-* [SHT30 Humidity Sensor](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors#sht30-humidity-sensor)
-* [User Button](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors#user-button)
+* [Overview]()
+* [APDS9960 Color, Gesture and Proximity Sensor](./Feather-nRF52840-Sense-Onboard-Sensors#apds9960-color-gesture-and-proximity-sensor)
+* [BMP280 Temperature and Pressure Sensor](./Feather-nRF52840-Sense-Onboard-Sensors#bmp280-temperature-and-pressure-sensor)
+* [LIS3MDL Magnetometer](./Feather-nRF52840-Sense-Onboard-Sensors#lis3mdl-magnetometer)
+* [LSM6DS33 Gyro and Accelerometer](./Feather-nRF52840-Sense-Onboard-Sensors#lsm6ds33-gyro-and-accelerometer)
+* [MP34DT01-M PDM Microphone and Sound Sensor](./Feather-nRF52840-Sense-Onboard-Sensors#mp34dt01-m-pdm-microphone-and-sound-sensor)
+* [SHT30 Humidity Sensor](./Feather-nRF52840-Sense-Onboard-Sensors#sht30-humidity-sensor)
+* [User Button](./Feather-nRF52840-Sense-Onboard-Sensors#user-button)
 
 ### Onboard actuators
-* [LED](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Actuators#led)
-* [NeoPixel RGB LED](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Actuators#neopixel-rgb-led)
+* [LED](./Feather-nRF52840-Sense-Onboard-Actuators#led)
+* [NeoPixel RGB LED](./Feather-nRF52840-Sense-Onboard-Actuators#neopixel-rgb-led)
 
 ### Grove sensors (on request)
 * [Button](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#button)
