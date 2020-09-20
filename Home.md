@@ -46,7 +46,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [LED](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#led)
 
 ### Grove adapters (on request)
-* [Grove Shield for Feather](./Grove-Adapters#grove-shield-for-feather) by Particle
+* [Grove Shield for Feather](./Grove-Adapters#grove-shield-for-feather)
 * [Grove Jumper Wires](./Grove-Adapters#grove-jumper-wires)
 
 ## IoT platforms
