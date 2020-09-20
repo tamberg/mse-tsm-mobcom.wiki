@@ -29,7 +29,8 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [User Button](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors#user-button)
 
 ### Onboard actuators
-* [Feather nRF52840 Sense onboard actuators](./Feather-nRF52840-Sense-Onboard-Actuators)
+* [LED](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Actuators#led)
+* [NeoPixel RGB LED](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Actuators#neopixel-rgb-led)
 
 ### Grove sensors (on request)
 * [Button](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#button)
