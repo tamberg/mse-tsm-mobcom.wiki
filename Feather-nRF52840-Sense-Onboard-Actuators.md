@@ -13,7 +13,8 @@ Red LED, pin D13 or LED_BUILTIN in Arduino.
 * Example: File > Examples > Basics > Blink (replace LED_BUILTIN with GPIO number)
 
 ## NeoPixel RGB LED
-NeoPixel RGB LED, pin D8 in Arduino.
+### Pinout
+Pin D8 in Arduino.
 
 ## Code
 ### Arduino
