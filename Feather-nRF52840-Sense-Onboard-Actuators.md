@@ -25,3 +25,4 @@ Pin D8 in Arduino.
 
 ## Resources
 * https://github.com/adafruit/Adafruit_NeoPixel w/ [examples](https://github.com/adafruit/Adafruit_NeoPixel/tree/master/examples)
+* https://learn.adafruit.com/adafruit-feather-sense/pinouts#neopixel-and-status-leds-3058306-27
