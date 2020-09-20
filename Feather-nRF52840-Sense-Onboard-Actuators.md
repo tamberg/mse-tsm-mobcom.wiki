@@ -7,5 +7,18 @@ Blue LED, labeled *Conn*, is the connectivity status LED, and is user-controllab
 ## Red LED
 Red LED, pin D13 or LED_BUILTIN in Arduino.
 
+## Code
+### Arduino
+* https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/ (built-in)
+* Example: File > Examples > Basics > Blink (replace LED_BUILTIN with GPIO number)
+
 ## NeoPixel RGB LED
 NeoPixel RGB LED, pin D8 in Arduino.
+
+## Code
+### Arduino
+* Library: 
+* Example: File > Examples > Adafruit_NeoPixel > ...
+
+## Resources
+* https://github.com/adafruit/Adafruit_NeoPixel
