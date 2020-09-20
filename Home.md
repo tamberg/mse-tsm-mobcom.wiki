@@ -20,7 +20,13 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Feather nRF52840 Sense](./Feather-nRF52840-Sense) with BLE
 
 ### Onboard sensors
-* [Feather nRF52840 Sense onboard sensors](./Feather-nRF52840-Sense-Onboard-Sensors)
+* [APDS9960 Color, Gesture and Proximity Sensor](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors#apds9960-color-gesture-and-proximity-sensor)
+* [BMP280 Temperature and Pressure Sensor](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors#bmp280-temperature-and-pressure-sensor)
+* [LIS3MDL Magnetometer](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors#lis3mdl-magnetometer)
+* [LSM6DS33 Gyro and Accelerometer](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors#lsm6ds33-gyro-and-accelerometer)
+* [MP34DT01-M PDM Microphone and Sound Sensor](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors#mp34dt01-m-pdm-microphone-and-sound-sensor)
+* [SHT30 Humidity Sensor](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors#sht30-humidity-sensor)
+* [User Button](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors#user-button)
 
 ### Onboard actuators
 * [Feather nRF52840 Sense onboard actuators](./Feather-nRF52840-Sense-Onboard-Actuators)
