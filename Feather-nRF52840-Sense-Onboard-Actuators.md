@@ -1,10 +1,12 @@
-## Amber LED
+# LED
+## Pinout
+### Amber LED
 Amber LED, labeled *CHG*, is the charge status LED, flashing if no battery is present, steady if a battery is charging.
 
-## Blue LED
+### Blue LED
 Blue LED, labeled *Conn*, is the connectivity status LED, and is user-controllable using pin D4 in Arduino.
 
-## Red LED
+### Red LED
 Red LED, pin D13 or LED_BUILTIN in Arduino.
 
 ## Code
@@ -12,8 +14,8 @@ Red LED, pin D13 or LED_BUILTIN in Arduino.
 * https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/ (built-in)
 * Example: File > Examples > Basics > Blink (replace LED_BUILTIN with GPIO number)
 
-## NeoPixel RGB LED
-### Pinout
+# NeoPixel RGB LED
+## Pinout
 Pin D8 in Arduino.
 
 ## Code
