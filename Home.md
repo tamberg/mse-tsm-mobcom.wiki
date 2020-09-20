@@ -20,7 +20,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Feather nRF52840 Sense](./Feather-nRF52840-Sense) with BLE
 
 ### Onboard sensors
-* [Overview]()
+* [Overview](./Feather-nRF52840-Sense-Onboard-Sensors#overview)
 * [APDS9960 Color, Gesture and Proximity Sensor](./Feather-nRF52840-Sense-Onboard-Sensors#apds9960-color-gesture-and-proximity-sensor)
 * [BMP280 Temperature and Pressure Sensor](./Feather-nRF52840-Sense-Onboard-Sensors#bmp280-temperature-and-pressure-sensor)
 * [LIS3MDL Magnetometer](./Feather-nRF52840-Sense-Onboard-Sensors#lis3mdl-magnetometer)
