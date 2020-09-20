@@ -34,31 +34,31 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [NeoPixel RGB LED](./Feather-nRF52840-Sense-Onboard-Actuators#neopixel-rgb-led)
 
 ### Grove sensors (on request)
-* [Button](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#button)
-* [Light Sensor v1.2](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#light-sensor-v12)
-* [Rotary Angle Sensor](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#rotary-angle-sensor)
-* [Temperature & Humidity Sensor](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#temperature--humidity-sensor)
-* [Ultrasonic Ranger](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#ultrasonic-ranger)
+* [Button](./Grove-Sensors#button)
+* [Light Sensor v1.2](./Grove-Sensors#light-sensor-v12)
+* [Rotary Angle Sensor](./Grove-Sensors#rotary-angle-sensor)
+* [Temperature & Humidity Sensor](./Grove-Sensors#temperature--humidity-sensor)
+* [Ultrasonic Ranger](./Grove-Sensors#ultrasonic-ranger)
 
 ### Grove actuators (on request)
-* [4-Digit Display](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#4-digit-display-tm1637)
-* [Buzzer](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#buzzer)
-* [Chainable RGB LED](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#chainable-rgb-led)
-* [LED](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#led)
+* [4-Digit Display](./Grove-Actuators#4-digit-display-tm1637)
+* [Buzzer](./Grove-Actuators#buzzer)
+* [Chainable RGB LED](./Grove-Actuators#chainable-rgb-led)
+* [LED](./Grove-Actuators#led)
 
 ### Grove adapters (on request)
 * [Grove Shield for Feather](./Grove-Adapters#grove-shield-for-feather)
 * [Grove Jumper Wires](./Grove-Adapters#grove-jumper-wires)
 
 ## IoT platforms
-* [Dweet.io](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#dweetio)
-* [IFTTT](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#ifttt)
-* [Node-RED](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#node-red)
-* [ThingSpeak](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#thingspeak)
+* [Dweet.io](./IoT-Platforms#dweetio)
+* [IFTTT](./IoT-Platforms#ifttt)
+* [Node-RED](./IoT-Platforms#node-red)
+* [ThingSpeak](./IoT-Platforms#thingspeak)
 
 ## Resources
 ### IoT books
-* [Tech](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#tech)
-* [Design](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#design)
-* [Makers](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#makers)
-* [Future](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#future)
+* [Tech](./IoT-Books#tech)
+* [Design](./IoT-Books#design)
+* [Makers](./IoT-Books#makers)
+* [Future](./IoT-Books#future)
