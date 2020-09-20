@@ -1,3 +1,6 @@
+# Overview
+The [Feather nRF52840 Sense](./Feather-nRF52840-Sense) has a number of onboard actuators.
+
 # LED
 ## Pinout
 ### Amber LED
