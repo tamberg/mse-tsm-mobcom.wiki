@@ -17,8 +17,8 @@ NeoPixel RGB LED, pin D8 in Arduino.
 
 ## Code
 ### Arduino
-* Library: 
+* Library: Sketch > Include Library > Manage Libraries... > **Adafruit_NeoPixel** > Install
 * Example: File > Examples > Adafruit_NeoPixel > ...
 
 ## Resources
-* https://github.com/adafruit/Adafruit_NeoPixel
+* https://github.com/adafruit/Adafruit_NeoPixel w/ [examples](https://github.com/adafruit/Adafruit_NeoPixel/tree/master/examples)
