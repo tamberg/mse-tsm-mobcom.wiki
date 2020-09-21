@@ -50,6 +50,8 @@ LIS3MDL|0x1C|-
 LSM6DS33|0x6A|3
 SHT30|0x44|-
 
+See also [onboard sensors](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Sensors) and [actuators](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feather-nRF52840-Sense-Onboard-Actuators).
+
 ## Resources
 * https://learn.adafruit.com/adafruit-feather-sense
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather ([.pdf](https://cdn-learn.adafruit.com/downloads/pdf/introducing-the-adafruit-nrf52840-feather.pdf))
