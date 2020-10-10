@@ -3,11 +3,10 @@ The [Feather nRF52840 Sense](./Feather-nRF52840-Sense) has a number of onboard a
 
 # LED
 ## Pinout
-### Amber LED
-Amber LED, labeled *CHG*, is the charge status LED, flashing if no battery is present, steady if a battery is charging.
-
 ### Blue LED
-Blue LED, labeled *Conn*, is the connectivity status LED, and is user-controllable using pin D4 in Arduino.
+LED_BLUE or LED_CONN or PIN_LED2, which is [defined as](https://github.com/adafruit/Adafruit_nRF52_Arduino/blob/master/variants/feather_nrf52840_sense/variant.h#L46) digital pin 4.
+
+Also serves as the connectivity status LED.
 
 ### Red LED
 LED_BUILTIN or LED_RED or PIN_LED1, which is [defined as](https://github.com/adafruit/Adafruit_nRF52_Arduino/blob/master/variants/feather_nrf52840_sense/variant.h#L45) digital pin 13.
