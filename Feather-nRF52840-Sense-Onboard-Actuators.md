@@ -19,7 +19,7 @@ Red LED, pin D13 or LED_BUILTIN in Arduino.
 
 # NeoPixel RGB LED
 ## Pinout
-Pin D8 in Arduino.
+PIN_NEOPIXEL, which is [defined as](https://github.com/adafruit/Adafruit_nRF52_Arduino/blob/master/variants/feather_nrf52840_sense/variant.h#L47) digital pin 8.
 
 ## Code
 ### Arduino
