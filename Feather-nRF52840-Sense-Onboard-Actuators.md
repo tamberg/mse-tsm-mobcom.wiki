@@ -9,7 +9,7 @@ LED_BLUE or LED_CONN or PIN_LED2, which is [defined as](https://github.com/adafr
 Also serves as the connectivity status LED.
 
 ### Red LED
-LED_BUILTIN or LED_RED or PIN_LED1, which is [defined as](https://github.com/adafruit/Adafruit_nRF52_Arduino/blob/master/variants/feather_nrf52840_sense/variant.h#L45) digital pin 13.
+LED_RED or LED_BUILTIN or PIN_LED1, which is [defined as](https://github.com/adafruit/Adafruit_nRF52_Arduino/blob/master/variants/feather_nrf52840_sense/variant.h#L45) digital pin 13.
 
 ## Code
 ### Arduino
