@@ -33,6 +33,10 @@ $ ls /dev/cu.*
 $ ./adafruit-nrfutil-macos --verbose dfu serial --package feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip -p /dev/cu.usbmodem<ABCD> -b 115200 --singlebank --touch 1200</pre>
     * On Windows, using [adafruit-nrfutil.exe](https://github.com/adafruit/Adafruit_nRF52_nrfutil/releases/latest), type<pre>
 $ adafruit-nrfutil.exe --verbose dfu serial --package feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip --port COM<XY> -b 115200 --singlebank --touch 1200</pre>
+* If, on Linux, you get an upload failed message with the following error - /dev/ttyACM0 permission denied:
+    * Make sure your user has enough permissions to access /dev/ttyACM0
+    * Check permissions of /dev/ttyACM0: ls -alh /dev/ttyACM0
+    * Add your user to the corresponding group (e.g. Arch Linux uucp) or change permissions of /dev/ttyACM0
 
 #### Language
 * https://www.arduino.cc/reference/en/
