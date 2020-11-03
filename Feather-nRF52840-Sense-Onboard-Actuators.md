@@ -24,6 +24,7 @@ PIN_NEOPIXEL, which is [defined as](https://github.com/adafruit/Adafruit_nRF52_A
 ### Arduino
 * Library: Sketch > Include Library > Manage Libraries... > **Adafruit_NeoPixel** > Install
 * Example: File > Examples > Adafruit_NeoPixel > ...
+* Or [nRF52840Sense_NeoPixel.ino](https://github.com/tamberg/mse-tsm-mobcom/blob/master/05/Arduino/nRF52840Sense_NeoPixel/nRF52840Sense_NeoPixel.ino)
 
 ## Resources
 * https://github.com/adafruit/Adafruit_NeoPixel w/ [examples](https://github.com/adafruit/Adafruit_NeoPixel/tree/master/examples)
