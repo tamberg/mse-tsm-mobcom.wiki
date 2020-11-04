@@ -23,7 +23,8 @@
 * Example: File > Examples > Adafruit BLE Libraries for Bluefruit52 > ...
 
 #### Troubleshooting
-* If you get _Error loading Python lib_ on older versions of MacOS, build _adafruit-nrfutil_ from source: https://github.com/adafruit/Adafruit_nRF52_Arduino/issues/184#issuecomment-423879874
+* If you get _Error loading Python lib_ on older versions of MacOS:
+    * build _adafruit-nrfutil_ from source, see https://github.com/adafruit/Adafruit_nRF52_Arduino/issues/184#issuecomment-423879874
 * If the nRF52840 USB does not show up in _Tools > Port_ anymore, try to reset or update the bootloader:
 https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/update-bootloader
     * Double-click the nRF52840 reset button to mount ```/Volumes/NRF52BOOT```
@@ -34,10 +35,10 @@ $ ls /dev/cu.*
 $ ./adafruit-nrfutil-macos --verbose dfu serial --package feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip -p /dev/cu.usbmodem<ABCD> -b 115200 --singlebank --touch 1200</pre>
     * On Windows, using [adafruit-nrfutil.exe](https://github.com/adafruit/Adafruit_nRF52_nrfutil/releases/latest), type<pre>
 $ adafruit-nrfutil.exe --verbose dfu serial --package feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip --port COM<XY> -b 115200 --singlebank --touch 1200</pre>
-* If you get _Error compiling for board Adafruit Feather Bluefruit Sense_
+* If you get _Error compiling for board Adafruit Feather Bluefruit Sense_:
     * If the log contains something like _adafruit-nrfutil.exe file does not exist_
     * Add an exclusion for the _adafruit-nrfutil.exe_ file to your anti virus scanner, as shown [here](https://github.com/tamberg/mse-tsm-mobcom/issues/7).
-* If, on Linux, you get an upload failed message with the following error - /dev/ttyACM0 permission denied:
+* If, on Linux, you get an upload failed message with error _/dev/ttyACM0 permission denied_:
     * Make sure your user has enough permissions to access /dev/ttyACM0
     * Check permissions of /dev/ttyACM0: ls -alh /dev/ttyACM0
     * Add your user to the corresponding group (e.g. Arch Linux uucp) or change permissions of /dev/ttyACM0
