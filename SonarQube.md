@@ -21,7 +21,7 @@ Installing a local instance of the SonarQube service.
 
 * On the console / terminal, type:
 
-      $ cd ANDROID_PROJECT
+      $ cd YOUR_ANDROID_PROJECT_PATH
       $ chmod +x gradlew
       $ ./gradlew sonarqube \
         -Dsonar.projectKey=blinky \
