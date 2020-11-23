@@ -5,7 +5,9 @@ Installing a local instance of the SonarQube service.
 
 ## Getting a new SonarQube project token
 
-* ...
+* Open http://localhost:9000/
+* Create a new project
+* Generate YOUR_SONARQUBE_PROJECT_TOKEN
 
 ## Adding SonarQube to your Android project
 
