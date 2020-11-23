@@ -33,7 +33,7 @@ For details, see https://docs.sonarqube.org/latest/setup/get-started-2-minutes/
 
       $ cd YOUR_ANDROID_PROJECT_PATH
       $ ./gradlew sonarqube \
-        -Dsonar.projectKey=blinky \
+        -Dsonar.projectKey=YOUR_SONARQUBE_PROJECT_NAME \
         -Dsonar.host.url=http://localhost:9000 \
         -Dsonar.login=YOUR_SONARQUBE_PROJECT_TOKEN
 
