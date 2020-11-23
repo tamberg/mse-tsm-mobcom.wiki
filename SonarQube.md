@@ -1,9 +1,13 @@
 ## Installing the SonarQube service
-Installing a local instance of SonarQube
+Installing a local instance of the SonarQube service.
 
 * See https://docs.sonarqube.org/latest/setup/get-started-2-minutes/
 
-## Adding SonarQube to an Android project
+## Creating a new SonarQube project
+
+* ...
+
+## Adding SonarQube to your Android project
 
 * Open your Android project
 * Open the _build.gradle_ file
@@ -13,8 +17,7 @@ Installing a local instance of SonarQube
           id "org.sonarqube" version "2.7"
       }
 
-## Creating a new SonarQube project
-* ...
+## Running a SonarQube analysis
 
-## Running SonarQube
 * ...
+* Access the result on 
