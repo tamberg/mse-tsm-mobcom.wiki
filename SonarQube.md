@@ -27,7 +27,7 @@ For details, see https://docs.sonarqube.org/latest/setup/get-started-2-minutes/
           id "org.sonarqube" version "2.7"
       }
 
-## Running SonarQube with your token
+## Running SonarQube with your project token
 
 * Open a terminal, type:
 
