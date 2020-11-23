@@ -3,7 +3,8 @@ Installing a local instance of the SonarQube service.
 
 * Download [sonarqube-8.5.1.38104.zip](https://binaries.sonarsource.com/Distribution/sonarqube/sonarqube-8.5.1.38104.zip)
 * Unzip _sonarqube-8.5.1.38104.zip_ as a non-root user.
-* Run _sonar.sh_ as a non-root user:
+* On Windows, run _sonarqube\bin\windows-x86-64\StartSonar.bat_
+* On MacOS or Linux, run _sonar.sh_ as a non-root user, e.g.
 
       $ cd sonarqube-8.5.1.38104/bin/macosx-universal-64
       $ ./sonar.sh console
