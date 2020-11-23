@@ -9,9 +9,9 @@ Installing a local instance of SonarQube
 * Open the _build.gradle_ file
 * After the _buildscript {}_ block, add
 
-        plugins {
-            id "org.sonarqube" version "2.7"
-        }
+    plugins {
+        id "org.sonarqube" version "2.7"
+    }
 
 ## Creating a new SonarQube project
 * ...
