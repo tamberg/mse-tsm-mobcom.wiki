@@ -19,7 +19,7 @@ Installing a local instance of the SonarQube service.
 
 ## Running SonarQube with your token
 
-* On the console / terminal, type:
+* Open a terminal, type:
 
       $ cd YOUR_ANDROID_PROJECT_PATH
       $ chmod +x gradlew
