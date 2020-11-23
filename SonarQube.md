@@ -11,7 +11,7 @@ Installing a local instance of the SonarQube service.
 
 * Open your Android project
 * Open the _build.gradle_ file
-* After the _buildscript {}_ block, add
+* After the _buildscript { ... }_ block, add
 
       plugins {
           id "org.sonarqube" version "2.7"
