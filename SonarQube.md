@@ -29,4 +29,4 @@ Installing a local instance of the SonarQube service.
         -Dsonar.login=YOUR_SONARQUBE_PROJECT_TOKEN
 
 
-* Access the result on 
+* Access the result on http://localhost:9000/
