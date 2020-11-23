@@ -6,6 +6,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 ### Development environment
 * [Android Studio](./Android-Studio)
 * [Arduino IDE](./Arduino-IDE)
+* [SonarQube](./SonarQube)
 
 ### Command-line tools
 * [curl](./Command-Line-Tools#curl)
