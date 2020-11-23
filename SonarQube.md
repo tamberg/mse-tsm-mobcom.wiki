@@ -41,6 +41,6 @@ For details, see https://docs.sonarqube.org/latest/setup/get-started-2-minutes/
 * Access the result on http://localhost:9000/
 
 ## Troubleshooting
-* On _permission denied: ./gradlew_ try:
+* If _permission denied: ./gradlew_ try:
 
       $ chmod +x gradlew
