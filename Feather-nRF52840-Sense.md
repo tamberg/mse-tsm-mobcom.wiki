@@ -48,8 +48,13 @@ $ adafruit-nrfutil.exe --verbose dfu serial --package feather_nrf52840_express_b
 * https://www.arduino.cc/reference/en/
 
 ## Pinout
-* https://learn.adafruit.com/adafruit-feather-sense/pinouts
 <img title="CC BY-SA adafruit.com" src="https://cdn-shop.adafruit.com/970x728/4516-13.jpg" width="540"/>
+
+<img title="CC BY-SA adafruit.com" src="https://live.staticflickr.com/65535/51577105734_3c1f49eff7_b.jpg"/>
+
+* Based on https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB/blob/master/Adafruit%20Feather%20nRF52840%20pinout.pdf
+* See also https://learn.adafruit.com/adafruit-feather-sense/pinouts
+
 
 ### I2C Addresses
 Sensor|I2C address|IRQ pin
