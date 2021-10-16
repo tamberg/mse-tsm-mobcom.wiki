@@ -23,15 +23,10 @@
 * Example: File > Examples > Adafruit BLE Libraries for Bluefruit52 > ...
 
 #### Troubleshooting
-* If you get _Error loading Python lib_ on older versions of MacOS:
-    * build _adafruit-nrfutil_ from source, see https://github.com/adafruit/Adafruit_nRF52_Arduino/issues/184#issuecomment-423879874
-* If you get a _Couldn't find a Board on the selected port_ error:
-    * Double-click the nRF52840 reset button to mount ```/Volumes/NRF52BOOT```
-    * Check _Tools > Port_ again, often the board shows up again, if not continue below.
-* If the nRF52840 USB does not show up in _Tools > Port_ anymore:
-    * Double-click the nRF52840 reset button to mount ```/Volumes/NRF52BOOT```
-    * Check _Tools > Port_ again, often the board shows up again, if not continue below.
-    * Try to update the bootloader, 
+* If you get an _Undefined reference to Serial_ error, add `#include "Adafruit_TinyUSB.h";`, see https://github.com/tamberg/fhnw-iot/issues/22
+* If you get _Error loading Python lib_, update _adafruit-nrfutil_, see https://github.com/tamberg/fhnw-iot/issues/21
+* If the nRF52840 USB does not show up in _Tools > Port_ anymore, double-click the _reset_ button.
+* If that does not help, try to update the bootloader:
 the following steps are from https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/update-bootloader
     * Download the latest DFU firmware, e.g. [feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.9/feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip)
     * On MacOS, using [adafruit-nrfutil-macos](https://github.com/adafruit/Adafruit_nRF52_nrfutil/releases/download/%24%28APPVEYOR_REPO_TAG_NAME%29/adafruit-nrfutil-macos), type<pre>
