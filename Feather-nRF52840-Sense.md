@@ -25,6 +25,9 @@
 #### Troubleshooting
 * If you get _Error loading Python lib_ on older versions of MacOS:
     * build _adafruit-nrfutil_ from source, see https://github.com/adafruit/Adafruit_nRF52_Arduino/issues/184#issuecomment-423879874
+* If you get a _Couldn't find a Board on the selected port_ error:
+    * Double-click the nRF52840 reset button to mount ```/Volumes/NRF52BOOT```
+    * Check _Tools > Port_ again, often the board shows up again, if not continue below.
 * If the nRF52840 USB does not show up in _Tools > Port_ anymore:
     * Double-click the nRF52840 reset button to mount ```/Volumes/NRF52BOOT```
     * Check _Tools > Port_ again, often the board shows up again, if not continue below.
