@@ -24,11 +24,11 @@ D2 |**5**
 D3 |**6**
 D4 |**9**
 D5 |**10**
-D6<sup>*</sup>|**21**
+D6<sup>*</sup>|**23**
 D7<sup>*</sup>|**22**
-I2C_1 SCL|**21** (SCL)
+I2C_1 SCL|**23** (SCL)
 I2C_1 SDA|**22** (SDA)
-I2C_2 SCL|**21** (SCL)
+I2C_2 SCL|**23** (SCL)
 I2C_2 SDA|**22** (SDA)
 UART TX|**1** (TX)
 UART RX|**0** (RX)
