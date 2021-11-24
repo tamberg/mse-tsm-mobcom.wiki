@@ -12,7 +12,7 @@
 * [Layout](https://community.particle.io/uploads/default/original/3X/f/5/f53141349fdb736887dbd6e5bc55586220be32ba.png) via [this forum post](https://community.particle.io/t/particle-mesh-starter-kit-grove-adapter-issue/48059/2) or [as a ZIP](https://github.com/SeeedDocument/Grove-Shield-for-Particle-Mesh/raw/master/res/Grove%20Shield%20for%20Particle%20Mesh.zip) from Seeed.
 
 ### Mapping
-Grove|nRF52840 Sense
+Grove|nRF52840
 :---|:---
 A0 |A0
 A1 |A1
