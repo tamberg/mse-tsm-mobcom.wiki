@@ -13,11 +13,15 @@ Limited availability, get in touch.
 * https://www.seeedstudio.com/Grove-UV-Sensor.html $9.90
 * https://www.seeedstudio.com/Grove-Infrared-Emitter.html $3.90 (4)
 * https://www.seeedstudio.com/Grove-Infrared-Receiver.html $3.90 (3)
+* https://www.seeedstudio.com/Grove-Infrared-Reflective-Sensor-v1-2.html $5.40
+* https://www.seeedstudio.com/Grove-IR-Distance-Interrupter-p-1278.html $2.90
 * https://www.seeedstudio.com/Grove-Tilt-Switch.html $2.90
 * https://www.seeedstudio.com/Grove-Water-Sensor.html $2.90
 * https://www.seeedstudio.com/Grove-Capacitive-Moisture-Sensor-Corrosion-Resistant.html $6.50
 * https://www.seeedstudio.com/Grove-Moisture-Sensor.html $2.99 (3)
 * https://www.seeedstudio.com/Grove-Electricity-Sensor.html $5.90
+* https://www.seeedstudio.com/Grove-Hall-Sensor-p-965.html $6.50
+* https://www.seeedstudio.com/Grove-Magnetic-Switch.html $3.20
 * https://www.seeedstudio.com/Grove-Laser-PM2-5-Sensor-HM3301.html $29.90
 * https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-SHT31.html $11.90
 * https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-Pro-AM2302-DHT22.html $9.90
