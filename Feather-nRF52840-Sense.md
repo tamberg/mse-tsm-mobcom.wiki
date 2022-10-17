@@ -6,7 +6,7 @@
 * https://learn.adafruit.com/adafruit-feather-sense/arduino-support-setup
 
 #### Setup (for experts)
-* Preferences > Additional Boards Manager URL: ```https://www.adafruit.com/package_adafruit_index.json```
+* Preferences > Additional Boards Manager URL: ```https://adafruit.github.io/arduino-board-index/package_adafruit_index.json```
 * Tools > Board > Boards Manager... > Adafruit nRF52
 * Linux only:
     <pre>$ sudo apt-get install python3
