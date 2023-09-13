@@ -58,7 +58,6 @@ See also [onboard sensors](https://github.com/tamberg/mse-tsm-mobcom/wiki/Feathe
 
 ## Resources
 * https://learn.adafruit.com/adafruit-feather-sense
-* https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather ([.pdf](https://cdn-learn.adafruit.com/downloads/pdf/introducing-the-adafruit-nrf52840-feather.pdf))
 * https://www.nordicsemi.com/Products/Low-power-short-range-wireless/nRF52840
 * https://www.bluetooth.com/specifications/%20bluetooth-core-specification/bluetooth5
 * https://www.arm.com/products/silicon-ip-cpu/cortex-m/cortex-m4
