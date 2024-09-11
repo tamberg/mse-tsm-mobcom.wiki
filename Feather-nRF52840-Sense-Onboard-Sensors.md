@@ -61,11 +61,11 @@ Wired to I2C on standard pins, address 0x6A and IRQ on digital pin 3.
 
 ## Code
 ### Arduino
-* Library: Sketch > Include Library > Manage Libraries... > **Adafruit_LSM6DS33** > Install 
-* Example: File > Examples > Adafruit_LSM6DS33 > ...
+* Library: Sketch > Include Library > Manage Libraries... > **Adafruit_LSM6DS** > Install 
+* Example: File > Examples > Adafruit_LSM6DS > ...
 
 ## Resources
-* https://github.com/adafruit/Adafruit_LSM6DS33 w/ [examples](https://github.com/adafruit/Adafruit_LSM6DS33/tree/master/examples)
+* https://github.com/adafruit/Adafruit_LSM6DS w/ [examples](https://github.com/adafruit/Adafruit_LSM6DS/tree/master/examples)
 * https://learn.adafruit.com/adafruit-feather-sense/pinouts#step-3058190
 
 # MP34DT01-M PDM Microphone and Sound Sensor
