@@ -17,7 +17,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Wireshark](https://wireshark.org)
 
 ## Hardware
-<img src="https://live.staticflickr.com/65535/54059645819_12d00652fd_b.jpg" width="540"/>
+<img src="https://live.staticflickr.com/65535/54058470427_57351e53c6_b.jpg" width="540"/>
 
 ### Microcontroller
 * [Feather nRF52840 Sense](./Feather-nRF52840-Sense) with BLE
