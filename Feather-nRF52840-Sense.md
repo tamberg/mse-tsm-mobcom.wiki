@@ -1,5 +1,5 @@
 ## Buy
-* https://www.adafruit.com/product/4516 (~29$, w/ sensors)
+* https://www.adafruit.com/product/4516 (~49$, w/ sensors)
 ## Code
 ### Arduino
 #### Setup (step-by-step)
