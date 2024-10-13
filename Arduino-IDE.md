@@ -1,5 +1,5 @@
 ## Installing the Arduino IDE
-* https://www.arduino.cc/en/Main/Software > Download
+* https://www.arduino.cc/en/Main/Software > Download 2.3.x
 
 ## Installing a library
 * https://www.arduino.cc/en/Guide/Libraries
