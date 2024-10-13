@@ -5,7 +5,7 @@
 * https://www.arduino.cc/en/Guide/Libraries
 
 ## Adding board support
-* [Feather nRF52840 Express](https://github.com/tamberg/fhnw-iot/wiki/Feather-nRF52840-Express#arduino)
+* [Feather nRF52840 Sense](Feather-nRF52840-Sense#arduino)
 
 ## Language reference
 * https://www.arduino.cc/reference/en/
