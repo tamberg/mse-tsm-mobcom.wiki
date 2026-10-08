@@ -37,17 +37,10 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [NeoPixel RGB LED](./Feather-nRF52840-Sense-Onboard-Actuators#neopixel-rgb-led)
 
 ### Grove sensors (on request)
-* [Button](./Grove-Sensors#button)
-* [Light Sensor v1.2](./Grove-Sensors#light-sensor-v12)
-* [Rotary Angle Sensor](./Grove-Sensors#rotary-angle-sensor)
-* [Temperature & Humidity Sensor](./Grove-Sensors#temperature--humidity-sensor)
-* [Ultrasonic Ranger](./Grove-Sensors#ultrasonic-ranger)
+* FHNW IoT Library [List of Sensors](https://github.com/fhnw-imvs/fhnw-iot-library/tree/main/Hardware/Sensors)
 
 ### Grove actuators (on request)
-* [4-Digit Display](./Grove-Actuators#4-digit-display-tm1637)
-* [Buzzer](./Grove-Actuators#buzzer)
-* [Chainable RGB LED](./Grove-Actuators#chainable-rgb-led)
-* [LED](./Grove-Actuators#led)
+* FHNW IoT Library [List of Actuators](https://github.com/fhnw-imvs/fhnw-iot-library/tree/main/Hardware/Actuators)
 
 ### Grove adapters (on request)
 * [Grove Shield for Feather](./Grove-Adapters#grove-shield-for-feather)
